@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "storage": "sqlite",
+  "name": "Office Supplies Register",
+  "slug": "office-supplies",
+  "description": "This local SQLite record register contains a collection of office supplies, including a required text field 'name' and a required number field 'quantity'. The records are stored in a single collection named 'supplies'.",
+  "entities": [
+    {
+      "key": "supplies",
+      "label": "Supplies",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "quantity",
+          "label": "Quantity",
+          "type": "number",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    "Preserve the explicitly specified record collections and fields."
+  ],
+  "limitations": [
+    "Guided compact local SQLite profile only; no relationships, authentication, financial workflows or public hosting.",
+    "Other natural-language requirements are not independently certified."
+  ]
+}

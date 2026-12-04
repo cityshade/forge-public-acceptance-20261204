@@ -1,0 +1,11 @@
+{
+  "name": "office-supplies",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.mjs",
+    "build": "node --check server.mjs && node --check start.mjs && node --check public/app.js && node --check storage.mjs",
+    "test": "node --test app.test.mjs"
+  }
+}

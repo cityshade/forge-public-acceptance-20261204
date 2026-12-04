@@ -1,0 +1,59 @@
+{
+  "mode": "synthetic-read-only",
+  "scaffoldDigest": "d418d116531675cd1df8cd4fd9e531b7a3f0000522f5efd374696bfa50b523ba",
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "6d58eb8de2aaf281e0e58018d94e7e515d403cedfd89d738b24c39422f9a5958"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "58b297c05b09d9dd16047ecc078fd2ecbf295d471178fcb4d4dc1c8f06c22679"
+    },
+    {
+      "path": "blueprint.json",
+      "sha256": "5c8fa548bc4876850698d769149a70785e637f0535514dd52fefd206c0dc55d4"
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "720b7728eeb1a62b1a86b1e47bbc86fb7f086e197ede5a021eefb116530a89b7"
+    },
+    {
+      "path": "start.mjs",
+      "sha256": "09e9975e6c449ec2d6592cf6cbfb930d561628b651630fcf2af83ceb87a5e69c"
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "421edad835510b836c086266d0770c18506c3d1ce7933d1de9c54dfe5fb153d4"
+    },
+    {
+      "path": "public/style.css",
+      "sha256": "2f4f25b33c9fc272f89e0257de7804c5dfde06b382d3277e1733cd2782d098b5"
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "e83cc1188bf927ea9744f72caa48054b381fb07c1db01b1e1d9dee8c23d8472a"
+    },
+    {
+      "path": "app.test.mjs",
+      "sha256": "f901d826423ac5e85391428bb25b23e0dda6ee1a500ed2fecc176f8d7491f290"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "8ad7c156211aead77386755a3eb0d9d13f266ada65389632b24828200fd616c9"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e76745d0ff54b5e3a35304716186b69745322be10448c7c970e86a9fb9d22dee"
+    },
+    {
+      "path": "storage.mjs",
+      "sha256": "2130a85034e699fdc213f09ad63b796f01c3b7577d085f610e3ce263066a1799"
+    },
+    {
+      "path": "migrations/001-initial.sql",
+      "sha256": "db57bfa8adb417479baa298500624afb79573c56caa04e01e23eb97ba8a98919"
+    }
+  ],
+  "scope": "Explicitly authorized public synthetic read-only demo. No production persistence, external integrations or user data."
+}
